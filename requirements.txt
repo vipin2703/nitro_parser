@@ -1,0 +1,19 @@
+# ----------------------------------------------------------------------------
+# Nitro Parser — GPU-only requirements
+# Tested on: Python 3.14.5 (free-threaded / no-GIL build), CUDA 12.8
+# ----------------------------------------------------------------------------
+
+# --- PyTorch (CUDA 12.8 build) ----------------------------------------------
+# These wheels are NOT on PyPI by default — install with the extra index below:
+#   pip install torch==2.11.0+cu128 torchvision==0.26.0+cu128 --extra-index-url https://download.pytorch.org/whl/cu128
+torch==2.11.0+cu128
+torchvision==0.26.0+cu128
+
+# --- Docling (Heron Layout Parser + TableFormer, GPU-accelerated) -----------
+docling==2.97.0
+docling-core==2.78.1
+docling-ibm-models==3.13.2
+docling-parse==6.2.0
+
+# --- PDF text baseline (used for text-drop scoring) -------------------------
+PyMuPDF==1.27.2.3
